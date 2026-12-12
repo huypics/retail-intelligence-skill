@@ -1,5 +1,4 @@
 {
-  "$schema": "https://agentskills.io/schemas/plugin.json",
   "name": "retail-intelligence",
   "version": "0.5.0",
   "description": "Retail, eCommerce, and omnichannel advisory for small and mid-sized retailers.",
@@ -9,8 +8,14 @@
   },
   "homepage": "https://ai.huy.pics",
   "repository": "https://github.com/huypics/retail-intelligence-skill",
-  "license": "MIT",
-  "keywords": ["retail", "ecommerce", "omnichannel", "grocery", "inventory", "fulfillment"],
+  "keywords": [
+    "retail",
+    "ecommerce",
+    "omnichannel",
+    "grocery",
+    "inventory",
+    "fulfillment"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Retail Intelligence",
@@ -18,7 +23,12 @@
     "longDescription": "Practical advisory for small and mid-sized retailers working on eCommerce, omnichannel growth, customer journeys, inventory, fulfillment, merchandising, CRM, and retail analytics. It helps diagnose problems, compare options, plan experiments, and turn decisions into measurable actions. This public skill does not include or access the private Project X knowledge base.",
     "developerName": "Huy Nguyen",
     "category": "Business",
-    "capabilities": ["Retail strategy", "eCommerce analysis", "Omnichannel planning", "Retail experiments"],
+    "capabilities": [
+      "Retail strategy",
+      "eCommerce analysis",
+      "Omnichannel planning",
+      "Retail experiments"
+    ],
     "websiteURL": "https://ai.huy.pics",
     "defaultPrompt": [
       "Diagnose this retail growth problem and propose a measurable experiment.",
