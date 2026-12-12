@@ -1,15 +1,26 @@
 # ChatGPT compatibility
 
-ChatGPT currently does not provide a general flow for installing a personal Skill directly from a public GitHub repository URL.
+ChatGPT supports online installation through workspace plugin marketplaces imported from GitHub. Importing a marketplace is an admin action; members then install the plugin from the workspace directory according to workspace policy.
+
+## ChatGPT workspace plugin
+
+1. Open **Admin Console → Plugins → Add → Import marketplace**.
+2. Use `https://github.com/huypics/retail-intelligence-skill` as the source.
+3. Set the path to `.agents/plugins` and import the marketplace.
+4. Review the imported plugin, configure availability, and install it from the workspace directory.
+
+This flow requires a workspace plan and role that permit marketplace management. Importing from GitHub does not grant access to any private knowledge base.
+
+## Codex desktop
+
+Add the marketplace from the command line:
+
+```sh
+codex plugin marketplace add huypics/retail-intelligence-skill --sparse .agents/plugins
+```
+
+After adding the source, install Retail Intelligence from the Plugins Directory.
 
 ## Personal Skills
 
-Use the Skills customization flow supported by the user's ChatGPT account. If that flow requires a file, provide a compatible skill package through the UI. The skill must not claim that a remote GitHub installation has occurred.
-
-## Remote MCP apps
-
-ChatGPT workspaces that allow custom MCP apps can connect to a public HTTPS MCP endpoint. Retail Intelligence does not currently publish an MCP endpoint. Do not configure a guessed URL or claim this connection is available until a server has been implemented, secured, and verified.
-
-## GitHub app
-
-The GitHub app can provide access to a repository when the user authorizes it. Repository access is not the same as installing a personal Skill; treat it as a source-reading workflow.
+Personal Skills are a separate feature. If the user wants a personal Skill rather than a workspace plugin, use the account's supported Skills flow. Do not claim that installing the workspace plugin installed a personal Skill.
