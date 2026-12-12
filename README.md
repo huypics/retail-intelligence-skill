@@ -33,7 +33,20 @@ gemini extensions install https://github.com/huypics/retail-intelligence-skill
 
 ### ChatGPT
 
-ChatGPT does not currently install a personal Skill directly from a GitHub URL. Use the platform's supported Skills upload flow with a compatible skill package, or connect an approved remote MCP app if your workspace supports custom MCP servers. This repository does not yet provide a live MCP endpoint.
+Workspace admins can import the ChatGPT marketplace directly from this GitHub repository:
+
+1. Open **Admin Console → Plugins → Add → Import marketplace**.
+2. Set **Source** to `https://github.com/huypics/retail-intelligence-skill`.
+3. Set **Path** to `.agents/plugins` and import the marketplace.
+4. Review the imported plugin, set its workspace availability, and install it.
+
+For Codex desktop, add the GitHub marketplace from the command line:
+
+```sh
+codex plugin marketplace add huypics/retail-intelligence-skill --sparse .agents/plugins
+```
+
+Personal Skills and workspace plugins have different installation flows. GitHub marketplace import requires a ChatGPT workspace role with permission to manage plugins; availability depends on the plan and workspace policy.
 
 ## What it does
 
