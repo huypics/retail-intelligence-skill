@@ -1,6 +1,6 @@
 {
   "id": "retail-intelligence",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "name": "Retail Intelligence",
   "skill_entrypoint": "SKILL.md",
   "knowledge_included": false,
