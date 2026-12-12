@@ -20,10 +20,6 @@ Retail Intelligence là skill tư vấn cho các bài toán bán lẻ, eCommerce
 
 Bản phát hành công khai gồm hướng dẫn của skill và cấu hình cài đặt. Nội dung Knowledge Base riêng của Project X, thông tin đăng nhập và dữ liệu người dùng không nằm trong repository công khai.
 
-## Hướng dẫn theo nền tảng
-
-Đã bổ sung HDSD từng bước cho ChatGPT macOS, Codex, Google Antigravity, Claude Code và Gemini CLI: cách cài, cách gọi Retail Intelligence, cập nhật và xử lý khi skill chưa hiện. [Mở hướng dẫn sử dụng đầy đủ](platforms/USAGE.md).
-
 ## Tài khoản demo
 
 Trải nghiệm Retail Intelligence tại https://ai.huy.pics. Tên đăng nhập demo: `demo`; mật khẩu: `***` (gửi email đến [app@huy.pics](mailto:app@huy.pics) để được cấp).
@@ -137,10 +133,6 @@ Xem `manifest.json` để biết phiên bản phát hành và thông tin tương
 Retail Intelligence is a portable advisory skill for retail, eCommerce, and omnichannel challenges. It provides a shared set of instructions for Antigravity, Claude, Codex, Gemini, and platforms compatible with Agent Skills.
 
 The public release contains the skill instructions and installation configuration. The private Project X Knowledge Base, login credentials, and user data are not included in this public repository.
-
-### Platform guides
-
-Step-by-step guides for ChatGPT on macOS, Codex, Google Antigravity, Claude Code, and Gemini CLI cover installation, invoking Retail Intelligence, updating, and troubleshooting. See the [complete platform usage guide](platforms/USAGE.md).
 
 ### Demo account
 
