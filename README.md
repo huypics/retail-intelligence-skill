@@ -8,7 +8,7 @@ This public release contains the skill instructions and platform manifests only.
 
 ### Google Antigravity
 
-Install this GitHub plugin from the Antigravity app's Plugins panel, or run:
+Install directly from GitHub with the Antigravity CLI:
 
 ```sh
 agy plugin install https://github.com/huypics/retail-intelligence-skill
