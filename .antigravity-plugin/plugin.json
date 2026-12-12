@@ -3,10 +3,25 @@
   "name": "retail-intelligence",
   "displayName": "Retail Intelligence",
   "version": "0.5.0",
-  "description": "Practical retail, eCommerce, and omnichannel advisory skill.",
+  "description": "Practical retail, eCommerce, and omnichannel advisory for small and mid-sized retailers.",
   "suggestedPrompts": [
     "Diagnose this retail growth problem and propose a measurable experiment.",
     "Review this eCommerce journey for conversion and operational risks.",
     "Help me choose a fulfillment approach using total cost to serve."
+  ],
+  "logo": "assets/retail-intelligence.svg",
+  "author": {
+    "name": "Huy Nguyen",
+    "url": "https://ai.huy.pics"
+  },
+  "homepage": "https://ai.huy.pics",
+  "repository": "https://github.com/huypics/retail-intelligence-skill",
+  "keywords": [
+    "retail",
+    "ecommerce",
+    "omnichannel",
+    "grocery",
+    "inventory",
+    "fulfillment"
   ]
 }
