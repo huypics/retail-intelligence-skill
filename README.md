@@ -26,7 +26,7 @@ Bản phát hành công khai gồm hướng dẫn của skill và cấu hình c�
 
 ## Tài khoản demo
 
-Trải nghiệm Retail Intelligence tại https://ai.huy.pics. Tên đăng nhập demo là `demo`; mật khẩu được cung cấp riêng.
+Trải nghiệm Retail Intelligence tại https://ai.huy.pics. Tên đăng nhập demo: `demo`; mật khẩu: `app@huy.pics`. Hỗ trợ: [app@huy.pics](mailto:app@huy.pics).
 
 Đây là tài khoản dùng chung: lịch sử hội thoại và token được chia sẻ giữa người dùng. Không nhập thông tin cá nhân, dữ liệu khách hàng hoặc nội dung nhạy cảm. Repository này không chứa Knowledge Base riêng của Project X; quyền truy cập Knowledge Base trong ứng dụng không được bảo đảm bởi tài khoản demo.
 
@@ -144,7 +144,7 @@ Step-by-step guides for ChatGPT on macOS, Codex, Google Antigravity, Claude Code
 
 ### Demo account
 
-Try Retail Intelligence at https://ai.huy.pics. The demo username is `demo`; the password is shared separately.
+Try Retail Intelligence at https://ai.huy.pics. Demo username: `demo`; password: `app@huy.pics`. Support: [app@huy.pics](mailto:app@huy.pics).
 
 This is a shared account: conversation history and tokens are shared with other users. Do not enter personal information, customer data, or sensitive content. This repository does not include the private Project X Knowledge Base, and access to the Knowledge Base through the demo account is not guaranteed.
 
