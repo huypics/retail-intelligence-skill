@@ -1,0 +1,21 @@
+{
+  "name": "retail-intelligence",
+  "owner": {
+    "name": "Huy Nguyen"
+  },
+  "metadata": {
+    "description": "Retail and omnichannel advisory skills."
+  },
+  "plugins": [
+    {
+      "name": "retail-intelligence",
+      "source": {
+        "source": "local",
+        "path": "./claude-plugin"
+      },
+      "description": "Practical retail, eCommerce, and omnichannel advisory skill.",
+      "version": "0.4.0",
+      "category": "productivity"
+    }
+  ]
+}
