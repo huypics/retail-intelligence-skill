@@ -71,6 +71,10 @@ agy plugin install https://github.com/huypics/retail-intelligence-skill
 gemini extensions install https://github.com/huypics/retail-intelligence-skill
 ```
 
+### ChatGPT and Codex public directory
+
+The publisher package for OpenAI review is available as a [downloadable ZIP](https://github.com/huypics/retail-intelligence-skill/raw/refs/heads/main/marketplaces/openai/retail-intelligence-v0.5.0.zip). OpenAI reviews ZIP submissions before a plugin can appear in the public directory.
+
 ### ChatGPT workspace
 
 Quản trị viên workspace có thể vào **Admin Console → Plugins → Add → Import marketplace**, dùng URL repository `https://github.com/huypics/retail-intelligence-skill`, đặt **Path** là `.agents/plugins`, rồi import và cài plugin. Việc import phụ thuộc quyền quản trị và chính sách workspace.
