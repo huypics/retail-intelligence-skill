@@ -14,47 +14,31 @@ Trải nghiệm Retail Intelligence tại https://ai.huy.pics. Tên đăng nhậ
 
 Đây là tài khoản dùng chung: lịch sử hội thoại và token được chia sẻ giữa người dùng. Không nhập thông tin cá nhân, dữ liệu khách hàng hoặc nội dung nhạy cảm. Repository này không chứa Knowledge Base riêng của Project X; quyền truy cập Knowledge Base trong ứng dụng không được bảo đảm bởi tài khoản demo.
 
-## Cài trực tuyến trên Codex
+## Cài đặt theo nền tảng
 
-### Codex CLI
+Mỗi nền tảng có cách cài riêng. Chọn đúng nền tảng bạn đang dùng; xem [HDSD chi tiết](platforms/USAGE.md) để biết cách gọi skill và cập nhật.
 
-Cần phiên bản Codex CLI có hỗ trợ plugin marketplace. Chạy trong Terminal:
+### ChatGPT trên macOS
+
+- **Workspace:** Quản trị viên vào **Admin Console → Plugins → Add → Import marketplace**, nhập repository `https://github.com/huypics/retail-intelligence-skill`, đặt **Path** là `.agents/plugins`, rồi import và cấp quyền cài.
+- **Tài khoản cá nhân:** Thêm marketplace từ Codex CLI:
+  ```sh
+  codex plugin marketplace add huypics/retail-intelligence-skill --sparse .agents/plugins
+  ```
+  Sau đó mở ChatGPT → **Plugins**, chọn nguồn **Retail Intelligence** và cài. Hiện plugin chưa được niêm yết trong danh mục công khai.
+
+### Codex
+
+Thêm marketplace và cài plugin trong Terminal:
 
 ```sh
 codex plugin marketplace add huypics/retail-intelligence-skill \
   --sparse .agents/plugins \
   --sparse plugins/retail-intelligence
-```
-
-Cài plugin trực tiếp từ marketplace đã thêm:
-
-```sh
 codex plugin add retail-intelligence@retail-intelligence
-codex plugin list
 ```
 
-Hoặc mở Codex CLI, chạy `/plugins`, chọn marketplace **Retail Intelligence**, mở plugin cùng tên và chọn **Install**. Bắt đầu phiên làm việc mới để dùng skill.
-
-### Codex desktop
-
-1. Chạy lệnh `codex plugin marketplace add` ở trên trong Terminal.
-2. Mở **Plugins** trong Codex desktop và chọn marketplace **Retail Intelligence**.
-3. Chọn plugin **Retail Intelligence** rồi bấm **Install**.
-4. Mở phiên trò chuyện mới.
-
-### Gọi skill trong Codex
-
-Gọi trực tiếp bằng tên skill, sau đó thêm chế độ và yêu cầu:
-
-```text
-$retail-intelligence idea: Đề xuất cách tăng tỷ lệ thêm giỏ cho chuỗi cửa hàng thực phẩm.
-$retail-intelligence analysis: Phân tích vì sao tỷ lệ chuyển đổi giảm sau khi đổi giao diện.
-$retail-intelligence help: Hướng dẫn thiết kế thử nghiệm voucher cho khách quay lại.
-```
-
-Nếu phiên bản Codex của bạn hỗ trợ plugin nhưng chưa hỗ trợ lệnh `/plugins`, có thể cài từ CLI bằng lệnh `codex plugin add retail-intelligence@retail-intelligence` sau khi thêm marketplace.
-
-## Cài trực tuyến trên các nền tảng khác
+Hoặc dùng `/plugins` trong Codex CLI, chọn marketplace **Retail Intelligence** rồi bấm **Install**. Trong Codex desktop, mở **Plugins** sau khi đã thêm marketplace.
 
 ### Google Antigravity
 
@@ -75,13 +59,9 @@ agy plugin install https://github.com/huypics/retail-intelligence-skill
 gemini extensions install https://github.com/huypics/retail-intelligence-skill
 ```
 
-### ChatGPT and Codex public directory
+### OpenAI public directory
 
-The publisher package for OpenAI review is available as a [downloadable ZIP](https://github.com/huypics/retail-intelligence-skill/raw/refs/heads/main/marketplaces/openai/retail-intelligence-v0.5.1.zip). OpenAI reviews ZIP submissions before a plugin can appear in the public directory.
-
-### ChatGPT workspace
-
-Quản trị viên workspace có thể vào **Admin Console → Plugins → Add → Import marketplace**, dùng URL repository `https://github.com/huypics/retail-intelligence-skill`, đặt **Path** là `.agents/plugins`, rồi import và cài plugin. Việc import phụ thuộc quyền quản trị và chính sách workspace.
+Gói gửi OpenAI xét duyệt: [retail-intelligence-v0.5.1.zip](https://github.com/huypics/retail-intelligence-skill/raw/refs/heads/main/marketplaces/openai/retail-intelligence-v0.5.1.zip). Người dùng có thể cài trực tiếp từ danh mục sau khi gói được duyệt và niêm yết.
 
 ## Flow hoạt động
 
