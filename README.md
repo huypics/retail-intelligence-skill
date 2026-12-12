@@ -148,8 +148,8 @@ Each platform has its own installation flow. Choose the platform you use, then s
 Add the marketplace and install the plugin in Terminal:
 
 ```sh
-codex plugin marketplace add huypics/retail-intelligence-skill \\
-  --sparse .agents/plugins \\
+codex plugin marketplace add huypics/retail-intelligence-skill \
+  --sparse .agents/plugins \
   --sparse plugins/retail-intelligence
 codex plugin add retail-intelligence@retail-intelligence
 ```
