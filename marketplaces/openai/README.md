@@ -5,7 +5,7 @@ A skills-only plugin for practical retail, eCommerce, and omnichannel advisory.
 ## Included
 
 - The public `retail-intelligence` skill.
-- Marketplace metadata and square SVG listing icons.
+- Marketplace metadata and the Retail Intelligence robot avatar icon.
 - No private Project X knowledge base, user records, or credentials.
 
 ## Example prompts

@@ -1,6 +1,32 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "retail-intelligence",
-  "version": "0.5.0",
-  "description": "Practical retail, eCommerce, and omnichannel advisory skill."
+  "version": "0.5.1",
+  "description": "Retail and omnichannel advisory for growing businesses.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Retail Intelligence",
+        "shortDescription": "Retail & omnichannel advisor",
+        "longDescription": "Practical advice for retail, eCommerce, omnichannel growth, customer journeys, inventory, fulfillment, merchandising, CRM, and retail analytics. This public plugin does not include the private Project X knowledge base.",
+        "developerName": "Huy Nguyen",
+        "category": "Business",
+        "capabilities": [
+          "Retail strategy",
+          "eCommerce analysis",
+          "Omnichannel planning",
+          "Retail experiments"
+        ],
+        "websiteURL": "https://ai.huy.pics",
+        "defaultPrompt": [
+          "Find the best next step for this retail problem.",
+          "Review this eCommerce journey for conversion risks.",
+          "Compare fulfillment options by total cost to serve."
+        ],
+        "brandColor": "#7026D9",
+        "logo": "./assets/retail-intelligence.png",
+        "composerIcon": "./assets/retail-intelligence.png"
+      }
+    }
+  }
 }

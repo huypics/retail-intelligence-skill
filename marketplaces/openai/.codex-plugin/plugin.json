@@ -1,7 +1,7 @@
 {
   "name": "retail-intelligence",
-  "version": "0.5.0",
-  "description": "Retail, eCommerce, and omnichannel advisory for small and mid-sized retailers.",
+  "version": "0.5.1",
+  "description": "Retail, eCommerce, and omnichannel advisory for growing businesses.",
   "author": {
     "name": "Huy Nguyen",
     "url": "https://ai.huy.pics"
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Retail Intelligence",
     "shortDescription": "Retail & omnichannel advisor",
-    "longDescription": "Practical advisory for small and mid-sized retailers working on eCommerce, omnichannel growth, customer journeys, inventory, fulfillment, merchandising, CRM, and retail analytics. It helps diagnose problems, compare options, plan experiments, and turn decisions into measurable actions. This public skill does not include or access the private Project X knowledge base.",
+    "longDescription": "Practical advice for retail, eCommerce, omnichannel growth, customer journeys, inventory, fulfillment, merchandising, CRM, and retail analytics. This public plugin does not include the private Project X knowledge base.",
     "developerName": "Huy Nguyen",
     "category": "Business",
     "capabilities": [
@@ -31,12 +31,12 @@
     ],
     "websiteURL": "https://ai.huy.pics",
     "defaultPrompt": [
-      "Diagnose this retail growth problem and propose a measurable experiment.",
-      "Review this eCommerce journey for conversion and operational risks.",
-      "Help me choose a fulfillment approach using total cost to serve."
+      "Find the best next step for this retail problem.",
+      "Review this eCommerce journey for conversion risks.",
+      "Compare fulfillment options by total cost to serve."
     ],
-    "brandColor": "#153E75",
-    "logo": "./assets/retail-intelligence.svg",
-    "composerIcon": "./assets/retail-intelligence.svg"
+    "brandColor": "#7026D9",
+    "logo": "./assets/retail-intelligence.png",
+    "composerIcon": "./assets/retail-intelligence.png"
   }
 }

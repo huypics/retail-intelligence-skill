@@ -73,7 +73,7 @@ gemini extensions install https://github.com/huypics/retail-intelligence-skill
 
 ### ChatGPT and Codex public directory
 
-The publisher package for OpenAI review is available as a [downloadable ZIP](https://github.com/huypics/retail-intelligence-skill/raw/refs/heads/main/marketplaces/openai/retail-intelligence-v0.5.0.zip). OpenAI reviews ZIP submissions before a plugin can appear in the public directory.
+The publisher package for OpenAI review is available as a [downloadable ZIP](https://github.com/huypics/retail-intelligence-skill/raw/refs/heads/main/marketplaces/openai/retail-intelligence-v0.5.1.zip). OpenAI reviews ZIP submissions before a plugin can appear in the public directory.
 
 ### ChatGPT workspace
 

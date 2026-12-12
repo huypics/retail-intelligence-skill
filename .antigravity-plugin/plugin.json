@@ -2,14 +2,14 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "retail-intelligence",
   "displayName": "Retail Intelligence",
-  "version": "0.5.0",
-  "description": "Practical retail, eCommerce, and omnichannel advisory for small and mid-sized retailers.",
+  "version": "0.5.1",
+  "description": "Practical advice for retail, eCommerce, and omnichannel growth.",
   "suggestedPrompts": [
     "Diagnose this retail growth problem and propose a measurable experiment.",
     "Review this eCommerce journey for conversion and operational risks.",
     "Help me choose a fulfillment approach using total cost to serve."
   ],
-  "logo": "assets/retail-intelligence.svg",
+  "logo": "assets/retail-intelligence.png",
   "author": {
     "name": "Huy Nguyen",
     "url": "https://ai.huy.pics"

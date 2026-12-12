@@ -10,10 +10,11 @@
         "source": "local",
         "path": "./plugins/retail-intelligence"
       },
-      "version": "0.5.0",
-      "description": "Practical retail, eCommerce, and omnichannel advisory skill.",
+      "version": "0.5.1",
+      "description": "Retail and omnichannel advisory for growing businesses.",
       "interface": {
-        "displayName": "Retail Intelligence"
+        "displayName": "Retail Intelligence",
+        "shortDescription": "Retail & omnichannel advisor"
       },
       "policy": {
         "installation": "AVAILABLE"
