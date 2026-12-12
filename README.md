@@ -59,10 +59,6 @@ agy plugin install https://github.com/huypics/retail-intelligence-skill
 gemini extensions install https://github.com/huypics/retail-intelligence-skill
 ```
 
-### OpenAI public directory
-
-Gói gửi OpenAI xét duyệt: [retail-intelligence-v0.5.1.zip](https://github.com/huypics/retail-intelligence-skill/raw/refs/heads/main/marketplaces/openai/retail-intelligence-v0.5.1.zip). Người dùng có thể cài trực tiếp từ danh mục sau khi gói được duyệt và niêm yết.
-
 ## Flow hoạt động
 
 ```mermaid
@@ -115,3 +111,119 @@ Skill công khai chỉ chứa các nguyên tắc bán lẻ tổng quát. Skill k
 ## Phiên bản
 
 Xem `manifest.json` để biết phiên bản phát hành và thông tin tương thích.
+
+---
+
+## English version
+
+Retail Intelligence is a portable advisory skill for retail, eCommerce, and omnichannel challenges. It provides a shared set of instructions for Antigravity, Claude, Codex, Gemini, and platforms compatible with Agent Skills.
+
+The public release contains the skill instructions and installation configuration. The private Project X Knowledge Base, login credentials, and user data are not included in this public repository.
+
+### Platform guides
+
+Step-by-step guides for ChatGPT on macOS, Codex, Google Antigravity, Claude Code, and Gemini CLI cover installation, invoking Retail Intelligence, updating, and troubleshooting. See the [complete platform usage guide](platforms/USAGE.md).
+
+### Demo account
+
+Try Retail Intelligence at https://ai.huy.pics. The demo username is `demo`; the password is shared separately.
+
+This is a shared account: conversation history and tokens are shared with other users. Do not enter personal information, customer data, or sensitive content. This repository does not include the private Project X Knowledge Base, and access to the Knowledge Base through the demo account is not guaranteed.
+
+### Installation by platform
+
+Each platform has its own installation flow. Choose the platform you use, then see the [detailed usage guide](platforms/USAGE.md) for how to invoke and update the skill.
+
+#### ChatGPT for macOS
+
+- **Workspace:** A workspace administrator can open **Admin Console → Plugins → Add → Import marketplace**, enter `https://github.com/huypics/retail-intelligence-skill`, set **Path** to `.agents/plugins`, then import the marketplace and grant installation access.
+- **Personal account:** Add the marketplace from Codex CLI:
+  ```sh
+  codex plugin marketplace add huypics/retail-intelligence-skill --sparse .agents/plugins
+  ```
+  Then open ChatGPT → **Plugins**, choose the **Retail Intelligence** source, and install it. The plugin is not currently listed in the public directory.
+
+#### Codex
+
+Add the marketplace and install the plugin in Terminal:
+
+```sh
+codex plugin marketplace add huypics/retail-intelligence-skill \\
+  --sparse .agents/plugins \\
+  --sparse plugins/retail-intelligence
+codex plugin add retail-intelligence@retail-intelligence
+```
+
+Alternatively, run `/plugins` in Codex CLI, select the **Retail Intelligence** marketplace, then choose **Install**. In Codex desktop, open **Plugins** after adding the marketplace.
+
+#### Google Antigravity
+
+```sh
+agy plugin install https://github.com/huypics/retail-intelligence-skill
+```
+
+#### Claude Code
+
+```text
+/plugin marketplace add huypics/retail-intelligence-skill
+/plugin install retail-intelligence@retail-intelligence
+```
+
+#### Gemini CLI
+
+```sh
+gemini extensions install https://github.com/huypics/retail-intelligence-skill
+```
+
+### How it works
+
+```mermaid
+flowchart TD
+    A[Public GitHub repository] --> B[Choose a platform and install the marketplace or extension]
+    B --> C[Invoke Retail Intelligence and describe the request]
+    C --> D{Choose a mode}
+    D -->|No mode specified| E[Infer the appropriate mode]
+    D -->|idea / help / analysis / ...| F[Route the request by mode]
+    E --> G[Understand the retail context and check the facts]
+    F --> G
+    G --> H[Recommendations, next steps, and success metrics]
+```
+
+### Request modes
+
+A mode is an optional prefix that guides how the skill handles a request; modes are not separate plugins. Put the prefix before your request, or describe what you need in natural language. If you do not choose a mode, the skill selects one that fits.
+
+| Mode | Use it when you need | Expected output |
+|---|---|---|
+| `idea` | Finding opportunities or new approaches | Ideas prioritized by value, impact, effort, risk, and missing information |
+| `help` | Learning how to do a specific task | Step-by-step guidance, prerequisites, and common pitfalls |
+| `analysis` | Understanding a result, issue, or its causes | Observed facts, hypotheses, data gaps, and next checks |
+| `strategy` | Choosing a direction and priorities | Options, trade-offs, and a phased roadmap |
+| `experiment` | Testing a hypothesis | Experiment design, comparison groups, primary metric, guardrails, and decision criteria |
+| `audit` | Reviewing a journey, feature, or operation | Findings by severity, evidence, impact, and suggested fixes |
+| `decision` | Comparing multiple options | A criteria-based comparison and a recommendation with assumptions |
+| `plan` | Turning a chosen direction into action | Actions, dependencies, milestones, and measures; no invented owners or dates |
+
+### Examples
+
+```text
+idea: Suggest 10 ways to increase repeat visits for a grocery retailer, then rank them by impact and difficulty.
+
+analysis: Add-to-cart is increasing, but revenue is flat. Analyze possible causes and the data we should check.
+
+experiment: Design an A/B test to measure the impact of product recommendations on a product page.
+
+audit: Review an online order with in-store pickup and identify steps where customers may drop off.
+
+decision: Compare fulfillment from the nearest store with fulfillment from a central warehouse by speed, cost, and availability.
+
+plan: Create a 90-day plan to improve add-to-cart rate, including dependencies and KPIs.
+```
+
+### Knowledge Base policy
+
+The public skill contains general retail principles only. It does not automatically access `ai.huy.pics` or the private Knowledge Base. Use private content only when the platform is connected to that source and the user has access. The skill must not claim to have read unavailable content.
+
+### Version
+
+See `manifest.json` for the release version and compatibility details.
