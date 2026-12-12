@@ -8,7 +8,7 @@
       "name": "retail-intelligence",
       "source": {
         "source": "local",
-        "path": "./plugins/retail-intelligence"
+        "path": "./retail-intelligence"
       },
       "version": "0.4.0",
       "description": "Practical retail, eCommerce, and omnichannel advisory skill.",
