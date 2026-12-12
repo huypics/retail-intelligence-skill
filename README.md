@@ -16,21 +16,21 @@ codex plugin marketplace add huypics/retail-intelligence-skill \
   --sparse plugins/retail-intelligence
 ```
 
-Mở Codex rồi chạy lệnh `/plugins`. Chọn marketplace **Retail Intelligence**, mở plugin cùng tên và chọn **Install**. Bắt đầu phiên làm việc mới để dùng skill.
-
-Có thể kiểm tra marketplace đã được thêm chưa:
+Cài plugin trực tiếp từ marketplace đã thêm:
 
 ```sh
-codex plugin marketplace list
+codex plugin add retail-intelligence@retail-intelligence
+codex plugin list
 ```
+
+Hoặc mở Codex CLI, chạy `/plugins`, chọn marketplace **Retail Intelligence**, mở plugin cùng tên và chọn **Install**. Bắt đầu phiên làm việc mới để dùng skill.
 
 ### Codex desktop
 
-1. Mở **Plugins** trong Codex desktop.
-2. Thêm marketplace từ GitHub: `huypics/retail-intelligence-skill`.
-3. Chọn hai sparse paths: `.agents/plugins` và `plugins/retail-intelligence`.
-4. Mở marketplace **Retail Intelligence**, chọn plugin và bấm **Install**.
-5. Mở phiên trò chuyện mới.
+1. Chạy lệnh `codex plugin marketplace add` ở trên trong Terminal.
+2. Mở **Plugins** trong Codex desktop và chọn marketplace **Retail Intelligence**.
+3. Chọn plugin **Retail Intelligence** rồi bấm **Install**.
+4. Mở phiên trò chuyện mới.
 
 ### Gọi skill trong Codex
 
