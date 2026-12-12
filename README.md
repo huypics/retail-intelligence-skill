@@ -1,6 +1,22 @@
-# Retail Intelligence
+<div align="center">
+  <img src="assets/retail-intelligence.png" alt="Retail Intelligence logo" width="128">
+  <h1>Retail Intelligence</h1>
+  <p><strong>Practical retail, eCommerce, and omnichannel advisory.</strong></p>
+  <p>Turn retail challenges into clear analysis, practical decisions, and measurable action.</p>
+  <p>
+    <a href="#vietnamese">🇻🇳 Đọc tiếng Việt</a>
+    &nbsp;·&nbsp;
+    <a href="#english">🇬🇧 Read in English</a>
+  </p>
+</div>
 
-Portable advisory skill cho các bài toán bán lẻ, eCommerce và omnichannel. Dự án cung cấp cùng một bộ hướng dẫn cho Antigravity, Claude, Codex, Gemini và các nền tảng tương thích với Agent Skills.
+---
+
+<a id="vietnamese"></a>
+
+## Tiếng Việt
+
+Retail Intelligence là skill tư vấn cho các bài toán bán lẻ, eCommerce và omnichannel. Dự án cung cấp cùng một bộ hướng dẫn cho Antigravity, Claude, Codex, Gemini và các nền tảng tương thích với Agent Skills.
 
 Bản phát hành công khai gồm hướng dẫn của skill và cấu hình cài đặt. Nội dung Knowledge Base riêng của Project X, thông tin đăng nhập và dữ liệu người dùng không nằm trong repository công khai.
 
@@ -114,7 +130,9 @@ Xem `manifest.json` để biết phiên bản phát hành và thông tin tương
 
 ---
 
-## English version
+<a id="english"></a>
+
+## English
 
 Retail Intelligence is a portable advisory skill for retail, eCommerce, and omnichannel challenges. It provides a shared set of instructions for Antigravity, Claude, Codex, Gemini, and platforms compatible with Agent Skills.
 
