@@ -4,6 +4,12 @@ Portable advisory skill cho các bài toán bán lẻ, eCommerce và omnichannel
 
 Bản phát hành công khai gồm hướng dẫn của skill và cấu hình cài đặt. Nội dung Knowledge Base riêng của Project X, thông tin đăng nhập và dữ liệu người dùng không nằm trong repository công khai.
 
+## Tài khoản demo
+
+Trải nghiệm Retail Intelligence tại https://ai.huy.pics. Tên đăng nhập demo là `demo`; mật khẩu được cung cấp riêng.
+
+Đây là tài khoản dùng chung: lịch sử hội thoại và token được chia sẻ giữa người dùng. Không nhập thông tin cá nhân, dữ liệu khách hàng hoặc nội dung nhạy cảm. Repository này không chứa Knowledge Base riêng của Project X; quyền truy cập Knowledge Base trong ứng dụng không được bảo đảm bởi tài khoản demo.
+
 ## Cài trực tuyến trên Codex
 
 ### Codex CLI
