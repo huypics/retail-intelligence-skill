@@ -30,7 +30,9 @@ Trải nghiệm Retail Intelligence tại https://ai.huy.pics. Tên đăng nhậ
 
 Mỗi nền tảng có cách cài riêng. Chọn đúng nền tảng bạn đang dùng; xem [HDSD chi tiết](platforms/USAGE.md) để biết cách gọi skill và cập nhật.
 
-### ChatGPT trên macOS
+### ChatGPT trên macOS, Windows và Linux
+
+Ứng dụng ChatGPT desktop có trên macOS và Windows; trên Linux, dùng [ChatGPT trên web](https://chatgpt.com). Hướng dẫn cài marketplace cho workspace bên dưới áp dụng trên các hệ điều hành này.
 
 - **Workspace:** Quản trị viên vào **Admin Console → Plugins → Add → Import marketplace**, nhập repository `https://github.com/huypics/retail-intelligence-skill`, đặt **Path** là `.agents/plugins`, rồi import và cấp quyền cài.
 - **Tài khoản cá nhân:** Thêm marketplace từ Codex CLI:
@@ -144,7 +146,9 @@ This is a shared account: conversation history and tokens are shared with other 
 
 Each platform has its own installation flow. Choose the platform you use, then see the [detailed usage guide](platforms/USAGE.md) for how to invoke and update the skill.
 
-#### ChatGPT for macOS
+#### ChatGPT for macOS, Windows, and Linux
+
+The ChatGPT desktop app is available on macOS and Windows; on Linux, use [ChatGPT on the web](https://chatgpt.com). The workspace marketplace steps below apply across these operating systems.
 
 - **Workspace:** A workspace administrator can open **Admin Console → Plugins → Add → Import marketplace**, enter `https://github.com/huypics/retail-intelligence-skill`, set **Path** to `.agents/plugins`, then import the marketplace and grant installation access.
 - **Personal account:** Add the marketplace from Codex CLI:
