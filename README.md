@@ -4,6 +4,10 @@ Portable advisory skill cho các bài toán bán lẻ, eCommerce và omnichannel
 
 Bản phát hành công khai gồm hướng dẫn của skill và cấu hình cài đặt. Nội dung Knowledge Base riêng của Project X, thông tin đăng nhập và dữ liệu người dùng không nằm trong repository công khai.
 
+## Hướng dẫn theo nền tảng
+
+Đã bổ sung HDSD từng bước cho ChatGPT macOS, Codex, Google Antigravity, Claude Code và Gemini CLI: cách cài, cách gọi Retail Intelligence, cập nhật và xử lý khi skill chưa hiện. [Mở hướng dẫn sử dụng đầy đủ](platforms/USAGE.md).
+
 ## Tài khoản demo
 
 Trải nghiệm Retail Intelligence tại https://ai.huy.pics. Tên đăng nhập demo là `demo`; mật khẩu được cung cấp riêng.
